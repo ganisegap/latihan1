@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Nama Lengkap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Form Nama Lengkap</h2>
+    <form id="namaForm">
+      <label for="namaDepan">Nama Depan</label>
+      <input type="text" id="namaDepan" name="namaDepan" placeholder="Masukkan nama depan" required />
+
+      <label for="namaBelakang">Nama Belakang</label>
+      <input type="text" id="namaBelakang" name="namaBelakang" placeholder="Masukkan nama belakang" required />
+
+      <button type="submit">Tampilkan Nama Lengkap</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('namaForm').addEventListener('submit', function(event) {
+      event.preventDefault(); // Mencegah reload halaman
+      const namaDepan = document.getElementById('namaDepan').value.trim();
+      const namaBelakang = document.getElementById('namaBelakang').value.trim();
+      console.log(`Nama Lengkap : ${namaDepan} ${namaBelakang}`);
+      alert(`Nama Lengkap : ${namaDepan} ${namaBelakang}`);
+    });
+  </script>
+</body>
+</html>
